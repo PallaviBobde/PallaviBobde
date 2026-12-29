@@ -122,6 +122,36 @@ I enjoy understanding how things work, figuring out how they should work better,
 - Built mobile-friendly interfaces with a focus on usability and performance.
 - Worked on client requirements and delivered custom web solutions.
 
+flowchart TB
+    A(["👩‍💻 PALLAVI BOBDE<br/>Full-Stack Engineer"])
+
+    A --> B["Jiva Crafts<br/>Website Developer Intern<br/>2021 – 2022"]
+
+    B --> C["Bajaj Finserv Health<br/>Software Developer Intern<br/>2022 – 2023"]
+
+    C --> D["Bajaj Finserv Health<br/>Software Developer<br/>2023 – 2024"]
+
+    D --> E["VebersZone<br/>Software Developer<br/>2024 – Present"]
+
+    E --> F["Frontend Engineering"]
+    E --> G["Mobile Development"]
+    E --> H["Backend Engineering"]
+    E --> I["Product Engineering"]
+
+    F --> F1["React · Next.js · TypeScript"]
+    G --> G1["React Native · Android · iOS"]
+    H --> H1["Node.js · Express · APIs · Databases"]
+    I --> I1["Architecture · Deployment · Automation"]
+
+    classDef start fill:#312E81,stroke:#A78BFA,color:#fff,stroke-width:2px
+    classDef company fill:#172554,stroke:#60A5FA,color:#fff,stroke-width:1.5px
+    classDef branch fill:#164E63,stroke:#22D3EE,color:#fff
+    classDef skills fill:#1E293B,stroke:#64748B,color:#fff
+
+    class A start
+    class B,C,D,E company
+    class F,G,H,I branch
+    class F1,G1,H1,I1 skills
 ---
 
 ## 🚀 Featured Projects
