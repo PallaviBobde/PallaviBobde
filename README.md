@@ -1,3 +1,4 @@
+<!-- ============ HEADER ============ -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,50:6D28D9,100:58A6FF&height=210&section=header&text=Pallavi%20Bobde&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Product-Focused%20Full-Stack%20Engineer%20%C2%B7%20Web%20%C2%B7%20Mobile%20%C2%B7%20AI&descSize=17&descAlignY=58&animation=fadeIn" width="100%" alt="Pallavi Bobde, Product-Focused Full-Stack Engineer" />
 </p>
@@ -28,121 +29,125 @@
 
 ---
 
-## <img src="https://api.iconify.design/lucide/user.svg?color=%2358A6FF" width="24" height="24" alt="" /> About Me
+## 👋 About Me
 
-I build production web and mobile applications across healthcare, EdTech, legal-tech and fitness, from REST APIs and AI/RAG features to performance, SEO and deployment. I work closely with founders and product teams, from requirements to production.
-
-<table>
-  <tr>
-    <td width="25%" align="center" valign="top">
-      <img src="https://api.iconify.design/lucide/stethoscope.svg?color=%2358A6FF" width="30" height="30" alt="" /><br />
-      <h3>10K+</h3>
-      <sub>doctors use the app<br />I built modules for</sub>
-    </td>
-    <td width="25%" align="center" valign="top">
-      <img src="https://api.iconify.design/lucide/rocket.svg?color=%2358A6FF" width="30" height="30" alt="" /><br />
-      <h3>8</h3>
-      <sub>client projects delivered<br />end to end</sub>
-    </td>
-    <td width="25%" align="center" valign="top">
-      <img src="https://api.iconify.design/lucide/zap.svg?color=%2358A6FF" width="30" height="30" alt="" /><br />
-      <h3>~30%</h3>
-      <sub>smaller website bundle<br />at Bajaj Finserv Health</sub>
-    </td>
-    <td width="25%" align="center" valign="top">
-      <img src="https://api.iconify.design/lucide/trophy.svg?color=%2358A6FF" width="30" height="30" alt="" /><br />
-      <h3>Top 12</h3>
-      <sub>of 80 interns,<br />then full-time</sub>
-    </td>
-  </tr>
-</table>
+I turn ideas into functional, scalable digital products, from intuitive interfaces and robust backend systems to deployment and everything in between.
 
 ```ts
 const pallavi = {
   role: "Full-Stack Engineer",
   experience: "3+ years",
   basedIn: "Pune, India",
+  builtFor: ["healthcare tech", "business apps", "web", "mobile"],
   currentlyInto: ["Product Engineering", "AI-powered apps", "React Native", "0 → 1"],
-  principles: [
-    "Build for real users, not just requirements",
-    "Think about the product, not just the task",
-    "Learn fast, experiment often, keep shipping",
-  ],
+  motto: "Think in products. Engineer with purpose.",
 };
 ```
 
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <h3>🚀</h3>
+      <b>Real users first</b><br />
+      <sub>Build for people, not just requirements.</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <h3>🧠</h3>
+      <b>Product mindset</b><br />
+      <sub>Think beyond the assigned task.</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <h3>🏗️</h3>
+      <b>Built to scale</b><br />
+      <sub>Maintainable code and sound system design.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+      <h3>⚡</h3>
+      <b>Performance</b><br />
+      <sub>Usability and meaningful outcomes.</sub>
+    </td>
+    <td align="center" valign="top">
+      <h3>🧪</h3>
+      <b>Experiment</b><br />
+      <sub>Learn fast and try things often.</sub>
+    </td>
+    <td align="center" valign="top">
+      <h3>🔥</h3>
+      <b>Keep shipping</b><br />
+      <sub>From idea to production.</sub>
+    </td>
+  </tr>
+</table>
+
 ---
 
-## <img src="https://api.iconify.design/lucide/layers.svg?color=%2358A6FF" width="24" height="24" alt="" /> Tech Stack
+## 🧰 Tech Stack
 
 <table>
   <tr>
-    <td><img src="https://api.iconify.design/lucide/monitor.svg?color=%2358A6FF" width="20" height="20" alt="" /> <b>Frontend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,redux,tailwind,html,css" alt="React, Next.js, TypeScript, JavaScript, Redux, Tailwind, HTML, CSS" /><br /><sub>React Query · Responsive design</sub></td>
+    <td><b>🎨 Frontend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,redux,tailwind" alt="React, Next.js, TypeScript, JavaScript, Redux, Tailwind" /></td>
   </tr>
   <tr>
-    <td><img src="https://api.iconify.design/lucide/smartphone.svg?color=%2358A6FF" width="20" height="20" alt="" /> <b>Mobile</b></td>
-    <td><img src="https://skillicons.dev/icons?i=react,androidstudio,apple" alt="React Native, Android, iOS" /><br /><sub>React Native for Android and iOS</sub></td>
+    <td><b>📱 Mobile</b><br /><sub>React Native</sub></td>
+    <td><img src="https://skillicons.dev/icons?i=react,androidstudio,apple" alt="React Native, Android, iOS" /></td>
   </tr>
   <tr>
-    <td><img src="https://api.iconify.design/lucide/server.svg?color=%2358A6FF" width="20" height="20" alt="" /> <b>Backend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=nodejs,express,py,postgres,mongodb,appwrite" alt="Node.js, Express, Python, PostgreSQL, MongoDB, Appwrite" /><br /><sub>REST APIs · SQL · Convex · AI/RAG</sub></td>
+    <td><b>⚙️ Backend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=nodejs,express,py,postgres,mongodb,appwrite" alt="Node.js, Express, Python, PostgreSQL, MongoDB, Appwrite" /></td>
   </tr>
   <tr>
-    <td><img src="https://api.iconify.design/lucide/cloud.svg?color=%2358A6FF" width="20" height="20" alt="" /> <b>Cloud and Tools</b></td>
+    <td><b>☁️ Cloud & Tools</b></td>
     <td><img src="https://skillicons.dev/icons?i=aws,azure,docker,git,github,jest,figma" alt="AWS, Azure, Docker, Git, GitHub, Jest, Figma" /></td>
   </tr>
 </table>
 
 ---
 
-## <img src="https://api.iconify.design/lucide/rocket.svg?color=%2358A6FF" width="24" height="24" alt="" /> Featured Projects
+## 🚀 Featured Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%2358A6FF" width="22" height="22" alt="" /> EduZapp</h3>
-      <p>White-label, multi-tenant platform that lets coaching institutes launch their own branded Android, iOS and web apps, with live classes, courses, tests and assignments.</p>
-      <p><code>React Native</code> <code>Next.js</code> <code>Node.js</code> <code>Convex</code></p>
-      <a href="https://www.eduzapp.com/"><img src="https://img.shields.io/badge/Visit_site-7C3AED?style=for-the-badge" alt="Visit EduZapp" /></a>
+      <h3>🎓 EduZapp</h3>
+      <p>A branded online learning platform for educators and coaching institutes to launch and manage their own digital learning businesses.</p>
+      <p><code>React</code> <code>Next.js</code> <code>Node.js</code></p>
+      <a href="https://eduzapp.com"><img src="https://img.shields.io/badge/Explore_→-7C3AED?style=for-the-badge" alt="Explore EduZapp" /></a>
     </td>
     <td width="50%" valign="top">
-      <h3><img src="https://api.iconify.design/lucide/dumbbell.svg?color=%2358A6FF" width="22" height="22" alt="" /> FitOpe</h3>
-      <p>Fitness and nutrition PWA with a 265-food Indian nutrition database, workout generator, family circles and passkey fingerprint sign-in.</p>
-      <p><code>Next.js</code> <code>TypeScript</code> <code>Convex</code> <code>Tailwind</code></p>
-      <a href="https://your-fitope.vercel.app/welcome"><img src="https://img.shields.io/badge/Live_demo-0D9488?style=for-the-badge" alt="FitOpe live demo" /></a>
-      <a href="https://github.com/PallaviBobde/your-fitness"><img src="https://img.shields.io/badge/Code-30363D?style=for-the-badge" alt="FitOpe source code" /></a>
+      <h3>🎥 Video Meet</h3>
+      <p>A browser-based video conferencing app built around real-time communication and WebRTC.</p>
+      <p><code>Next.js</code> <code>WebRTC</code></p>
+      <a href="https://video-meet-iota.vercel.app"><img src="https://img.shields.io/badge/Explore_→-2563EB?style=for-the-badge" alt="Explore Video Meet" /></a>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3><img src="https://api.iconify.design/lucide/book-open.svg?color=%2358A6FF" width="22" height="22" alt="" /> Pragati Academy</h3>
-      <p>Production Android app where students access video lectures, study material, tests and quizzes.</p>
-      <p><code>React Native</code> <code>Android</code></p>
-      <a href="https://play.google.com/store/apps/details?id=com.pragatiacademy"><img src="https://img.shields.io/badge/Google_Play-15803D?style=for-the-badge" alt="Pragati Academy on Google Play" /></a>
+    <td valign="top">
+      <h3>▶️ MediaTube</h3>
+      <p>A YouTube-inspired media platform exploring content discovery, media experiences and application functionality.</p>
+      <p><code>React</code> <code>Node.js</code></p>
+      <a href="https://youtube-dada.vercel.app"><img src="https://img.shields.io/badge/Explore_→-EA4335?style=for-the-badge" alt="Explore MediaTube" /></a>
     </td>
-    <td width="50%" valign="top">
-      <h3><img src="https://api.iconify.design/lucide/video.svg?color=%2358A6FF" width="22" height="22" alt="" /> Video Meet</h3>
-      <p>Browser-based video conferencing built around real-time communication.</p>
-      <p><code>Next.js</code> <code>WebRTC</code></p>
-      <a href="https://video-meet-iota.vercel.app"><img src="https://img.shields.io/badge/Try_it-2563EB?style=for-the-badge" alt="Try Video Meet" /></a>
+    <td valign="top">
+      <h3>💻 VebersZone</h3>
+      <p>A digital solutions business focused on building websites, applications and custom software for businesses.</p>
+      <p><code>Web Development</code> <code>Business Solutions</code></p>
+      <a href="https://veberszone.com"><img src="https://img.shields.io/badge/Explore_→-0D9488?style=for-the-badge" alt="Explore VebersZone" /></a>
     </td>
   </tr>
 </table>
 
-<p align="center">
-  More: <a href="https://youtube-dada.vercel.app"><b>MediaTube</b></a>, a YouTube-inspired media platform · <a href="https://veberszone.com"><b>VebersZone</b></a>, digital solutions for businesses
-</p>
-
 ---
 
-## <img src="https://api.iconify.design/lucide/briefcase.svg?color=%2358A6FF" width="24" height="24" alt="" /> Experience
+## 💼 Experience
 
 ```mermaid
 flowchart LR
-    A["Jiva Crafts<br/>2021"] --> B["Bajaj Intern<br/>2022"]
-    B --> C["Bajaj Developer<br/>2023"]
-    C --> D["VebersZone<br/>2024 – Now"]
+    A["🌱 Jiva Crafts<br/>2021"] --> B["🩺 Bajaj Intern<br/>2022"]
+    B --> C["⚕️ Bajaj Developer<br/>2023"]
+    C --> D["🚀 VebersZone<br/>2024 – Now"]
 
     classDef past fill:#172554,stroke:#60A5FA,color:#fff
     classDef now fill:#4C1D95,stroke:#A78BFA,color:#fff,stroke-width:3px
@@ -151,47 +156,53 @@ flowchart LR
 ```
 
 <details open>
-<summary><b>Software Developer · VebersZone</b> | Sep 2024 – Present · Pune</summary>
+<summary><b>🚀 Software Developer · VebersZone</b> — Sep 2024 – Present · Pune</summary>
 <br />
 
-- Delivered **8 client projects** end to end with React, Next.js, React Native and Node.js, deploying on AWS with Docker.
-- Designed REST APIs with Node.js, Express, MongoDB and PostgreSQL.
-- Automated client reporting and operations with internal dashboards and tools.
-- Work directly with founders from requirements to deployment.
+- Architecting and developing end-to-end web apps, mobile apps and custom software.
+- Building complete product experiences: interfaces, backend APIs, databases and third-party integrations.
+- Working directly with founders and clients to turn business needs into technical solutions.
+- Owning development from requirement analysis to deployment and optimization.
+- Automating workflows to improve business processes.
 
 </details>
 
 <details>
-<summary><b>Software Developer · Bajaj Finserv Health</b> | Jul 2023 – Aug 2024 · Pune</summary>
+<summary><b>⚕️ Software Developer · Bajaj Finserv Health</b> — Jul 2023 – Aug 2024 · Pune</summary>
 <br />
 
-- Built patient-listing and EMR generation modules in <a href="https://play.google.com/store/apps/details?id=com.drx&hl=en_IN">Bajaj Health for Doctors</a>, used by **10K+ doctors** across India.
-- Shipped appointment scheduling and doctor profiles with TypeScript, Redux and React Query.
-- Cut the <a href="https://www.bajajfinservhealth.in/">Hospitals & Labs website</a> bundle size by **~30%** and improved its search visibility with technical SEO.
-- Improved homepage load speed and responsiveness.
+- Contributed to healthcare products serving doctors, hospitals and laboratories.
+- Built web and mobile experiences with Next.js, React and React Native.
+- Improved performance and code efficiency, with **~30% reduction in codebase size**.
+- Worked on API integrations, application workflows and UX improvements.
+- Collaborated through code reviews and Agile sprints.
 
 </details>
 
 <details>
-<summary><b>Software Developer Intern · Bajaj Finserv Health</b> | Aug 2022 – Jul 2023 · Pune</summary>
+<summary><b>🩺 Software Developer Intern · Bajaj Finserv Health</b> — Aug 2022 – Jul 2023 · Pune</summary>
 <br />
 
-- Developed production features for the DoctorRx React Native app on Android and iOS.
-- Ranked in the **top 12 of 80 interns** and converted to a full-time role.
+- Recognized among the **Top 12 interns** for technical contributions.
+- Developed and maintained DoctorRx, a React Native app for Android and iOS.
+- Implemented product features and improved existing functionality.
+- Partnered with project managers and designers to deliver requirements.
 
 </details>
 
 <details>
-<summary><b>Website Developer Intern · Jiva Crafts</b> | Jun 2021 – Jul 2022 · Remote</summary>
+<summary><b>🌱 Website Developer Intern · Jiva Crafts</b> — Jun 2021 – Jul 2022 · Remote</summary>
 <br />
 
-- Built responsive client websites with React and Node.js across several business domains.
+- Developed responsive websites and features with React.js and Node.js.
+- Built mobile-friendly interfaces focused on usability and performance.
+- Delivered custom web solutions for client requirements.
 
 </details>
 
 ---
 
-## <img src="https://api.iconify.design/lucide/activity.svg?color=%2358A6FF" width="24" height="24" alt="" /> GitHub Activity
+## 📊 GitHub Activity
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=PallaviBobde&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats" />
@@ -206,7 +217,7 @@ flowchart LR
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=PallaviBobde&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" alt="Contribution graph" />
 </p>
 
-<!-- SNAKE ANIMATION: add snake.yml, run it once, then delete this line and the closing line below.
+<!-- 🐍 SNAKE ANIMATION: add snake.yml, run it once, then delete this line and the closing line below.
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PallaviBobde/PallaviBobde/output/snake-dark.svg" />
@@ -217,22 +228,22 @@ flowchart LR
 
 ---
 
-## <img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%2358A6FF" width="24" height="24" alt="" /> Education and Certifications
+## 🎓 Education & Certifications
 
 **B.Tech, Information Technology** · University Institute of Technology, Bhopal · `2019 – 2023`
 
-Web Development (Udemy) · Git and GitHub Ultimate Guide (Coursera)
+📜 Web Development (Udemy) · Git and GitHub Ultimate Guide (Coursera)
 
 ---
 
-## <img src="https://api.iconify.design/lucide/send.svg?color=%2358A6FF" width="24" height="24" alt="" /> Let's Build Something
+## 🤝 Let's Build Something
 
 <p align="center">
   Got an interesting engineering challenge, an early-stage product,<br />or something to build from scratch?
 </p>
 
 <p align="center">
-  <a href="mailto:pallavibobde1@gmail.com"><img src="https://img.shields.io/badge/Say_Hello-7C3AED?style=for-the-badge" alt="Email me" /></a>
+  <a href="mailto:pallavibobde1@gmail.com"><img src="https://img.shields.io/badge/Say_Hello_👋-7C3AED?style=for-the-badge" alt="Email me" /></a>
 </p>
 
 <p align="center">
