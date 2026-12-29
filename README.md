@@ -18,6 +18,7 @@
 
 <p align="center">
   <a href="https://www.eduzapp.com/"><img src="assets/eduzapp.svg" width="100%" alt="EduZapp: branded learning apps and websites for coaching institutes."></a>
+  <a href="https://talenhire.com"><img src="assets/talenhire.svg" width="100%" alt="TalenHire: AI-powered interview platform."></a>
   <a href="https://your-fitope.vercel.app/welcome"><img src="assets/fitope.svg" width="49%" alt="FitOpe: fitness and nutrition app."></a>
   <a href="https://play.google.com/store/apps/details?id=com.pragatiacademy"><img src="assets/pragati.svg" width="49%" alt="Pragati Academy: Android learning app."></a>
   <a href="https://video-meet-iota.vercel.app"><img src="assets/videomeet.svg" width="100%" alt="Video Meet: browser-based video conferencing."></a>
@@ -27,6 +28,12 @@
   Also: <a href="https://github.com/PallaviBobde/your-fitness">FitOpe source code</a> ·
   <a href="https://youtube-dada.vercel.app">MediaTube</a> ·
   <a href="https://veberszone.com">VebersZone</a>
+</p>
+
+## Freelance and client work
+
+<p align="center">
+  <a href="https://nashgzorg.com"><img src="assets/nashgzorg.svg" width="100%" alt="Nash G Zorg: website for an elderly and home care provider."></a>
 </p>
 
 ## Tech stack
@@ -53,9 +60,12 @@
 
 **Software Developer, Bajaj Finserv Health** (Jul 2023 to Aug 2024)
 - Built patient-listing and EMR modules for [Bajaj Health for Doctors](https://play.google.com/store/apps/details?id=com.drx&hl=en_IN), used by **10K+ doctors**.
+- Shipped appointment scheduling and doctor profiles with TypeScript, Redux, React Query and REST APIs.
 - Cut the [Hospitals & Labs website](https://www.bajajfinservhealth.in/) bundle size by **about 30%** and improved its technical SEO.
+- Improved homepage load speed and overall responsiveness.
 
 **Software Developer Intern, Bajaj Finserv Health** (Aug 2022 to Jul 2023)
+- Developed production features for the DoctorRx React Native app on Android and iOS.
 - Ranked in the **top 12 of 80 interns** and converted to a full-time role.
 
 **Website Developer Intern, Jiva Crafts** (Jun 2021 to Jul 2022)
