@@ -162,6 +162,25 @@ I'm interested in collaborating with ambitious teams, building meaningful produc
 - **Email:** [pallavibobde1@gmail.com](mailto:pallavibobde1@gmail.com)
 - **GitHub:** [@PallaviBobde](https://github.com/PallaviBobde)
 
+## 📈 Contribution Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=PallaviBobde&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+</p>
+
+## 🏆 GitHub Achievements
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=PallaviBobde&theme=tokyonight&no-frame=true&row=1&column=6" width="100%" />
+</p>
+
+
 ---
 
 *Building products. Solving problems. Shipping at scale.*
+
+---
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/PallaviBobde/PallaviBobde/output/github-contribution-grid-snake-dark.svg" width="100%" />
+</p>
