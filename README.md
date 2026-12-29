@@ -49,10 +49,13 @@
 
 ## Experience and education
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/career-dark.svg">
-  <img src="assets/career-light.svg" width="100%" alt="Career timeline from 2019 to today.">
-</picture>
+<p align="center">
+  <img src="assets/experience.svg" width="820" alt="Experience: Software Developer at VebersZone since September 2024; Software Developer and Intern at Bajaj Finserv Health, 2022 to 2024; Website Developer Intern at Jiva Crafts, 2021 to 2022. Education: B.Tech in Information Technology, UIT Bhopal, 2019 to 2023.">
+</p>
+
+<details>
+<summary><b>Read the full details</b></summary>
+<br>
 
 **Software Developer, VebersZone** (Sep 2024 to present)
 - Delivered **8 client projects** end to end with React, Next.js, React Native and Node.js, deployed on AWS with Docker.
@@ -71,4 +74,4 @@
 **Website Developer Intern, Jiva Crafts** (Jun 2021 to Jul 2022)
 - Built responsive client websites with React and Node.js.
 
-**B.Tech in Information Technology**, University Institute of Technology, Bhopal (2019 to 2023)
+</details>
