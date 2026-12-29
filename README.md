@@ -4,8 +4,6 @@
   <img src="pbgif.gif" width="650" alt="Girl coding animation" />
 </p>
 
-<h1 align="center">Hey, I'm Pallavi Bobde! 👋</h1>
-
 <h3 align="center">
   Product-Focused Full-Stack Engineer · Web · Mobile · AI
 </h3>
@@ -126,11 +124,8 @@ flowchart TB
     A(["👩‍💻 PALLAVI BOBDE<br/>Full-Stack Engineer"])
 
     A --> B["Jiva Crafts<br/>Website Developer Intern<br/>2021 – 2022"]
-
     B --> C["Bajaj Finserv Health<br/>Software Developer Intern<br/>2022 – 2023"]
-
     C --> D["Bajaj Finserv Health<br/>Software Developer<br/>2023 – 2024"]
-
     D --> E["VebersZone<br/>Software Developer<br/>2024 – Present"]
 
     E --> F["Frontend Engineering"]
