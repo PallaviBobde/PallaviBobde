@@ -1,21 +1,29 @@
 # Pallavi Bobde | Product-Focused Full-Stack Engineer
 
-Building scalable web applications, mobile experiences & AI-powered products.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=2500&pause=700&color=58A6FF&center=true&vCenter=true&width=750&lines=Building+Scalable+Web+Applications;Crafting+Mobile+Experiences;Exploring+AI-Powered+Products;Turning+Ideas+Into+Reality;Building+Products.+Solving+Problems." alt="Animated introduction" />
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/pallavi-bobde/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-000000?style=flat&logo=vercel)](https://pallavi-bobde.vercel.app/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=flat&logo=github)](https://github.com/PallaviBobde)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat&logo=gmail)](mailto:pallavibobde1@gmail.com)
+<p align="center">
+  Building scalable web applications, mobile experiences & AI-powered products.
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/pallavi-bobde/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://pallavi-bobde.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href="https://github.com/PallaviBobde"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="mailto:pallavibobde1@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=PallaviBobde&style=for-the-badge&color=blueviolet&label=PROFILE+VIEWS" />
+  <img src="https://img.shields.io/github/followers/PallaviBobde?style=for-the-badge&color=blue&label=FOLLOWERS" />
+  <img src="https://img.shields.io/github/stars/PallaviBobde?style=for-the-badge&color=yellow&label=STARS" />
+</p>
 
 ---
 
-<p>
-  <img src="https://komarev.com/ghpvc/?username=PallaviBobde&style=flat-square&color=blue&label=PROFILE+VIEWS" />
-  <img src="https://img.shields.io/github/followers/PallaviBobde?style=flat-square&color=blue&label=Followers" />
-  <img src="https://img.shields.io/github/stars/PallaviBobde?style=flat-square&color=yellow&label=Stars" />
-</p>
-
-## About Me
+## 👩‍💻 About Me
 
 I'm a **Product-Focused Full-Stack Engineer** with 3+ years of professional experience building and shipping web and mobile applications.
 
@@ -24,16 +32,17 @@ I enjoy working across the entire product development lifecycle — from underst
 I've worked on healthcare products, business applications, mobile experiences, and custom software solutions, collaborating with teams, founders, and clients to turn ideas into functional products.
 
 **What I focus on:**
-- Building scalable web applications with React and Next.js.
-- Developing cross-platform mobile applications with React Native.
-- Designing backend services and REST APIs with Node.js.
-- Creating maintainable architectures and reusable components.
-- Improving application performance and user experience.
-- Exploring AI-powered applications and intelligent automation.
+
+- 🚀 Building scalable web applications with React and Next.js.
+- 📱 Developing cross-platform mobile applications with React Native.
+- ⚙️ Designing backend services and REST APIs with Node.js.
+- 🧩 Creating maintainable architectures and reusable components.
+- ⚡ Improving application performance and user experience.
+- 🤖 Exploring AI-powered applications and intelligent automation.
 
 ---
 
-## Tech Stack
+## 🛠️ Tech Stack
 
 **Frontend Development**
 
@@ -56,16 +65,27 @@ MongoDB · PostgreSQL · Docker · AWS · Azure
 Git · GitHub · Jest · React Testing · Chrome DevTools · Lighthouse · npm · Yarn · VS Code · Agile Development
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,nodejs,express,python" />
+  <br/>
+  <strong>💻 FRONTEND & MOBILE</strong><br/><br/>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,redux,html,css,tailwind" />
 </p>
+
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=mongodb,postgres,appwrite,aws,docker,azure,git,github" />
+  <strong>⚙️ BACKEND & DATABASES</strong><br/><br/>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,python,mongodb,postgres,appwrite" />
 </p>
+
+<p align="center">
+  <strong>☁️ CLOUD & TOOLS</strong><br/><br/>
+  <img src="https://skillicons.dev/icons?i=aws,docker,azure,git,github,jest,vscode,figma" />
+</p>
+
 ---
 
-## Professional Experience
+## 💼 Professional Experience
 
 ### Software Developer | VebersZone
+
 *September 2024 – Present · Pune, India*
 
 - Architecting and developing end-to-end web applications, mobile apps, and custom software solutions.
@@ -75,6 +95,7 @@ Git · GitHub · Jest · React Testing · Chrome DevTools · Lighthouse · npm �
 - Developing workflow automation and improving business processes through technology.
 
 ### Software Developer | Bajaj Finserv Health
+
 *July 2023 – August 2024 · Pune, India*
 
 - Contributed to Bajaj Finserv Health's web and mobile products for doctors, hospitals, and laboratories.
@@ -84,6 +105,7 @@ Git · GitHub · Jest · React Testing · Chrome DevTools · Lighthouse · npm �
 - Participated in code reviews, sprint planning, and technical discussions.
 
 ### Software Developer Intern | Bajaj Finserv Health
+
 *August 2022 – July 2023 · Pune, India*
 
 - Selected among the **Top 12 interns** for technical contributions.
@@ -92,6 +114,7 @@ Git · GitHub · Jest · React Testing · Chrome DevTools · Lighthouse · npm �
 - Contributed to application improvements and production development.
 
 ### Website Developer Intern | Jiva Crafts
+
 *June 2021 – July 2022 · Remote*
 
 - Developed responsive websites using React.js and Node.js.
@@ -100,87 +123,139 @@ Git · GitHub · Jest · React Testing · Chrome DevTools · Lighthouse · npm �
 
 ---
 
-## Featured Projects
+## 🚀 Featured Projects
 
-### [EduZapp](https://eduzapp.com)
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3>🎓 EduZapp</h3>
+
+<a href="https://eduzapp.com">
+  <img src="https://img.shields.io/badge/Explore-EduZapp-7C3AED?style=for-the-badge" />
+</a>
+
 **SaaS · EdTech · Full-Stack Development**
 
 A branded online learning platform designed for educators and coaching institutes to launch and manage their own digital learning experiences.
 
-### [Video Meet](https://video-meet-iota.vercel.app)
+</td>
+<td width="50%" valign="top">
+
+<h3>🎥 Video Meet</h3>
+
+<a href="https://video-meet-iota.vercel.app">
+  <img src="https://img.shields.io/badge/Explore-Video_Meet-2563EB?style=for-the-badge" />
+</a>
+
 **Next.js · WebRTC · Real-Time Communication**
 
 A real-time video conferencing application built with Next.js and WebRTC.
 
-### [MediaTube](https://youtube-dada.vercel.app)
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3>▶️ MediaTube</h3>
+
+<a href="https://youtube-dada.vercel.app">
+  <img src="https://img.shields.io/badge/Explore-MediaTube-EA4335?style=for-the-badge" />
+</a>
+
 **React · Node.js · Media Streaming**
 
 A YouTube-inspired media streaming platform with a focus on frontend experiences and application functionality.
 
-### [VebersZone](https://veberszone.com)
+</td>
+<td width="50%" valign="top">
+
+<h3>💻 VebersZone</h3>
+
+<a href="https://veberszone.com">
+  <img src="https://img.shields.io/badge/Explore-VebersZone-0D9488?style=for-the-badge" />
+</a>
+
 **Web Development · Business Solutions**
 
 A digital solutions company website showcasing web development and software services.
 
+</td>
+</tr>
+</table>
 
 ---
 
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=PallaviBobde&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PallaviBobde&layout=compact&theme=tokyonight&hide_border=true" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=PallaviBobde&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PallaviBobde&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=PallaviBobde&theme=tokyonight&hide_border=true" />
+  <img width="65%" src="https://streak-stats.demolab.com?user=PallaviBobde&theme=tokyonight&hide_border=true&border_radius=10" />
 </p>
+
 ---
 
-## Education
+## 📈 Contribution Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=PallaviBobde&theme=tokyo-night&hide_border=true&area=true&custom_title=My%20Contribution%20Journey" width="100%" />
+</p>
+
+---
+
+## 🏆 GitHub Achievements
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=PallaviBobde&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" width="100%" />
+</p>
+
+---
+
+## 🎓 Education
 
 **Bachelor of Technology — Information Technology**
 
-University Institute of Technology, Bhopal  
+University Institute of Technology, Bhopal
+
 July 2019 – June 2023
 
 ---
 
-## Certifications
+## 📜 Certifications
 
 - Web Development — Udemy
 - Git and GitHub Ultimate Guide — Coursera
 
 ---
 
-## Let's Connect
+## 🤝 Let's Connect
 
 I'm interested in collaborating with ambitious teams, building meaningful products, and solving challenging engineering problems.
 
-- **Portfolio:** [pallavi-bobde.vercel.app](https://pallavi-bobde.vercel.app/)
-- **LinkedIn:** [Pallavi Bobde](https://www.linkedin.com/in/pallavi-bobde/)
-- **Email:** [pallavibobde1@gmail.com](mailto:pallavibobde1@gmail.com)
-- **GitHub:** [@PallaviBobde](https://github.com/PallaviBobde)
-
-## 📈 Contribution Activity
-
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=PallaviBobde&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+  <a href="https://pallavi-bobde.vercel.app/"><img src="https://img.shields.io/badge/🌐_Portfolio-Visit-7C3AED?style=for-the-badge" /></a>
+  <a href="https://www.linkedin.com/in/pallavi-bobde/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" /></a>
+  <a href="mailto:pallavibobde1@gmail.com"><img src="https://img.shields.io/badge/Email-Say_Hello-EA4335?style=for-the-badge&logo=gmail" /></a>
 </p>
-
-## 🏆 GitHub Achievements
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=PallaviBobde&theme=tokyonight&no-frame=true&row=1&column=6" width="100%" />
-</p>
-
 
 ---
 
-*Building products. Solving problems. Shipping at scale.*
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Thanks+for+visiting+my+profile!;Let's+build+something+amazing+together.;Keep+Building.+Keep+Learning.+Keep+Shipping." />
+</p>
 
----
+<p align="center">
+  <i>Building products. Solving problems. Shipping at scale. 🚀</i>
+</p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/PallaviBobde/PallaviBobde/output/github-contribution-grid-snake-dark.svg" width="100%" />
+</p>
+
+<p align="center">
+  <sub>Designed with ❤️ by Pallavi Bobde</sub>
 </p>
