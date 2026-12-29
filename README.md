@@ -9,6 +9,12 @@ Building scalable web applications, mobile experiences & AI-powered products.
 
 ---
 
+<p>
+  <img src="https://komarev.com/ghpvc/?username=PallaviBobde&style=flat-square&color=blue&label=PROFILE+VIEWS" />
+  <img src="https://img.shields.io/github/followers/PallaviBobde?style=flat-square&color=blue&label=Followers" />
+  <img src="https://img.shields.io/github/stars/PallaviBobde?style=flat-square&color=yellow&label=Stars" />
+</p>
+
 ## About Me
 
 I'm a **Product-Focused Full-Stack Engineer** with 3+ years of professional experience building and shipping web and mobile applications.
