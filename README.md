@@ -1,5 +1,15 @@
 # Pallavi Bobde
 
+<p align="center">
+  <img src="assets/pallavi-coding.gif" width="650" alt="Girl coding animation" />
+</p>
+
+<h1 align="center">Hey, I'm Pallavi Bobde! 👋</h1>
+
+<h3 align="center">
+  Product-Focused Full-Stack Engineer · Web · Mobile · AI
+</h3>
+
 ### Product-Focused Full-Stack Engineer | Web • Mobile • AI
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=800&lines=I+Build+Products%2C+Not+Just+Features.;From+Idea+to+Production.;Web+Applications+%7C+Mobile+Experiences;Engineering+Scalable+Digital+Products.;Building+What's+Next.)
