@@ -55,6 +55,12 @@ MongoDB · PostgreSQL · Docker · AWS · Azure
 
 Git · GitHub · Jest · React Testing · Chrome DevTools · Lighthouse · npm · Yarn · VS Code · Agile Development
 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,nodejs,express,python" />
+</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mongodb,postgres,appwrite,aws,docker,azure,git,github" />
+</p>
 ---
 
 ## Professional Experience
