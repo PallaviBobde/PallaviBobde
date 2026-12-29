@@ -1,7 +1,7 @@
 # Pallavi Bobde
 
 <p align="center">
-  <img src="assets/pallavi-coding.gif" width="650" alt="Girl coding animation" />
+  <img src="pbgif.gif" width="650" alt="Girl coding animation" />
 </p>
 
 <h1 align="center">Hey, I'm Pallavi Bobde! 👋</h1>
