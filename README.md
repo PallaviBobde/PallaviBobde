@@ -1,36 +1,21 @@
 # Pallavi Bobde
 
-### Product-Focused Full-Stack Engineer · Web · Mobile · AI
+### Product-Focused Full-Stack Engineer | Web • Mobile • AI
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=800&lines=I+Build+Products%2C+Not+Just+Features.;From+Idea+to+Production.;Web+Applications+%7C+Mobile+Experiences;Engineering+Scalable+Digital+Products.;Building+What%27s+Next](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=22\&duration=2800\&pause=900\&color=58A6FF\&center=true\&vCenter=true\&width=800\&lines=I+Build+Products%2C+Not+Just+Features.;From+Idea+to+Production.;Web+Applications+%7C+Mobile+Experiences;Engineering+Scalable+Digital+Products.;Building+What%27s+Next)." alt="Introduction" />
-\</p>
+![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=800&lines=I+Build+Products%2C+Not+Just+Features.;From+Idea+to+Production.;Web+Applications+%7C+Mobile+Experiences;Engineering+Scalable+Digital+Products.;Building+What's+Next.)
 
-\<p align="center">
-&#x20; \<b>3+ Years Experience\</b> \&nbsp;·\&nbsp;
-&#x20; \<b>Full-Stack Development\</b> \&nbsp;·\&nbsp;
-&#x20; \<b>Product Engineering\</b>
-\</p>
+**3+ Years Experience** · **Full-Stack Development** · **Product Engineering**
 
-\<p align="center">
-&#x20; I turn ideas into functional, scalable digital products — from intuitive interfaces and robust backend systems to deployment and everything in between.
-\</p>
+I turn ideas into functional, scalable digital products — from intuitive interfaces and robust backend systems to deployment and everything in between.
 
-\<p align="center">
-&#x20; \<a href="[https://pallavi-bobde.vercel.app/](https://pallavi-bobde.vercel.app/)">
-&#x20;   \<img src="[https://img.shields.io/badge/PORTFOLIO-Visit-7C3AED?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/PORTFOLIO-Visit-7C3AED?style=for-the-badge\&logo=vercel\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/pallavi-bobde/](https://www.linkedin.com/in/pallavi-bobde/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="mailto\:pallavibobde1\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/EMAIL-Let](https://img.shields.io/badge/EMAIL-Let)'s_Talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-&#x20; \</a>
-\</p>
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-Visit-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://pallavi-bobde.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pallavi-bobde/)
+[![Email](https://img.shields.io/badge/EMAIL-Let's_Talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pallavibobde1@gmail.com)
+[![GitHub](https://img.shields.io/badge/GITHUB-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PallaviBobde)
 
 ---
 
-## 👋 A Little About Me
+## 👋 About Me
 
 I'm Pallavi, a Full-Stack Engineer passionate about building products that solve real problems.
 
@@ -40,42 +25,55 @@ I enjoy understanding how things work, figuring out how they should work better,
 
 **My engineering philosophy:**
 
-- Build for real users, not just requirements.
-- Think about the product, not just the assigned task.
-- Write maintainable code and design systems that scale.
-- Focus on performance, usability, and meaningful outcomes.
-- Learn fast, experiment often, and keep shipping.
+- 🚀 Build for real users, not just requirements.
+- 🧠 Think about the product, not just the assigned task.
+- 🏗️ Write maintainable code and design systems that scale.
+- ⚡ Focus on performance, usability, and meaningful outcomes.
+- 🔥 Learn fast, experiment often, and keep shipping.
 
 **Currently interested in:** Product Engineering · AI-powered Applications · Full-Stack Systems · React Native · Building Products from 0 → 1.
 
 ---
 
-## ⚡ My Engineering Toolkit
+## ⚡ Tech Stack
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,redux,html,css,tailwind](https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,redux,html,css,tailwind)" />
-\</p>
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express,python,mongodb,postgres,appwrite](https://skillicons.dev/icons?i=nodejs,express,python,mongodb,postgres,appwrite)" />
-\</p>
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=react,docker,aws,azure,git,github,jest,vscode,figma](https://skillicons.dev/icons?i=react,docker,aws,azure,git,github,jest,vscode,figma)" />
-\</p>
+**Frontend & UI**
 
-| Area                 | Technologies                                   |
-| -------------------- | ---------------------------------------------- |
-| **Frontend**         | React.js, Next.js, TypeScript, JavaScript      |
-| **Mobile**           | React Native, Android, iOS                     |
-| **State & UI**       | Redux, React Query, Tailwind CSS, React Router |
-| **Backend**          | Node.js, Express.js, Python, REST APIs         |
-| **Databases**        | PostgreSQL, MongoDB                            |
-| **Backend Services** | Appwrite                                       |
-| **Cloud & DevOps**   | AWS, Azure, Docker                             |
-| **Testing & Tools**  | Jest, Git, GitHub, Chrome DevTools, Lighthouse |
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+
+**Mobile Development**
+
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
+![iOS](https://img.shields.io/badge/iOS-000000?style=flat-square&logo=apple&logoColor=white)
+
+**Backend & Databases**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Appwrite](https://img.shields.io/badge/Appwrite-FD366E?style=flat-square&logo=appwrite&logoColor=white)
+
+**Cloud, DevOps & Tools**
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 
 ---
 
-## 💼 Experience
+## 💼 Professional Experience
 
 ### Software Developer · VebersZone
 
@@ -116,69 +114,59 @@ I enjoy understanding how things work, figuring out how they should work better,
 
 ---
 
-## 🚀 Things I've Built
+## 🚀 Featured Projects
 
-I enjoy building products that combine engineering, usability, and real-world problem solving.
+### 🎓 EduZapp
+**EdTech · SaaS · Full-Stack Development**
 
-\<table>
-&#x20; \<tr>
-&#x20;   \<td width="50%" valign="top">
-&#x20;     \<h3>🎓 EduZapp\</h3>
-&#x20;     \<a href="[https://eduzapp.com](https://eduzapp.com)">
-&#x20;       \<img src="[https://img.shields.io/badge/LIVE_PROJECT-Explore-7C3AED?style=flat-square](https://img.shields.io/badge/LIVE_PROJECT-Explore-7C3AED?style=flat-square)" />
-&#x20;     \</a>
-&#x20;     \<p>\<b>EdTech · SaaS · Full-Stack\</b>\</p>
-&#x20;     A branded online learning platform for educators and coaching institutes to launch their own digital learning businesses.
-&#x20;     \<p>\<code>React\</code> \<code>Next.js\</code> \<code>Node.js\</code>\</p>
-&#x20;   \</td>
-&#x20;   \<td width="50%" valign="top">
-&#x20;     \<h3>🎥 Video Meet\</h3>
-&#x20;     \<a href="[https://video-meet-iota.vercel.app](https://video-meet-iota.vercel.app)">
-&#x20;       \<img src="[https://img.shields.io/badge/LIVE_PROJECT-Explore-2563EB?style=flat-square](https://img.shields.io/badge/LIVE_PROJECT-Explore-2563EB?style=flat-square)" />
-&#x20;     \</a>
-&#x20;     \<p>\<b>Real-Time Communication\</b>\</p>
-&#x20;     A browser-based video conferencing application built around real-time communication and WebRTC.
-&#x20;     \<p>\<code>Next.js\</code> \<code>WebRTC\</code>\</p>
-&#x20;   \</td>
-&#x20; \</tr>
-&#x20; \<tr>
-&#x20;   \<td width="50%" valign="top">
-&#x20;     \<h3>▶️ MediaTube\</h3>
-&#x20;     \<a href="[https://youtube-dada.vercel.app](https://youtube-dada.vercel.app)">
-&#x20;       \<img src="[https://img.shields.io/badge/LIVE_PROJECT-Explore-EA4335?style=flat-square](https://img.shields.io/badge/LIVE_PROJECT-Explore-EA4335?style=flat-square)" />
-&#x20;     \</a>
-&#x20;     \<p>\<b>Media · Full-Stack Development\</b>\</p>
-&#x20;     A YouTube-inspired media platform exploring content discovery, media experiences, and application functionality.
-&#x20;     \<p>\<code>React\</code> \<code>Node.js\</code>\</p>
-&#x20;   \</td>
-&#x20;   \<td width="50%" valign="top">
-&#x20;     \<h3>💻 VebersZone\</h3>
-&#x20;     \<a href="[https://veberszone.com](https://veberszone.com)">
-&#x20;       \<img src="[https://img.shields.io/badge/LIVE_PROJECT-Explore-0D9488?style=flat-square](https://img.shields.io/badge/LIVE_PROJECT-Explore-0D9488?style=flat-square)" />
-&#x20;     \</a>
-&#x20;     \<p>\<b>Digital Products · Business Solutions\</b>\</p>
-&#x20;     A digital solutions business focused on building websites, applications, and custom software for businesses.
-&#x20;     \<p>\<code>Web Development\</code> \<code>Business Solutions\</code>\</p>
-&#x20;   \</td>
-&#x20; \</tr>
-\</table>
+[![Explore EduZapp](https://img.shields.io/badge/EXPLORE-EduZapp-7C3AED?style=for-the-badge)](https://eduzapp.com)
+
+A branded online learning platform for educators and coaching institutes to launch and manage their own digital learning businesses.
+
+`React` `Next.js` `Node.js`
+
+### 🎥 Video Meet
+**Real-Time Communication**
+
+[![Explore Video Meet](https://img.shields.io/badge/EXPLORE-Video_Meet-2563EB?style=for-the-badge)](https://video-meet-iota.vercel.app)
+
+A browser-based video conferencing application built around real-time communication and WebRTC.
+
+`Next.js` `WebRTC`
+
+### ▶️ MediaTube
+**Media · Full-Stack Development**
+
+[![Explore MediaTube](https://img.shields.io/badge/EXPLORE-MediaTube-EA4335?style=for-the-badge)](https://youtube-dada.vercel.app)
+
+A YouTube-inspired media platform exploring content discovery, media experiences, and application functionality.
+
+`React` `Node.js`
+
+### 💻 VebersZone
+**Digital Products · Business Solutions**
+
+[![Explore VebersZone](https://img.shields.io/badge/EXPLORE-VebersZone-0D9488?style=for-the-badge)](https://veberszone.com)
+
+A digital solutions business focused on building websites, applications, and custom software for businesses.
+
+`Web Development` `Business Solutions`
 
 ---
 
-## 📊 GitHub at a Glance
+## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=PallaviBobde&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=PallaviBobde\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
-&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=PallaviBobde&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=PallaviBobde\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-\</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=PallaviBobde&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
 
-\<p align="center">
-&#x20; \<img width="75%" src="[https://streak-stats.demolab.com?user=PallaviBobde&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=PallaviBobde\&theme=tokyonight\&hide_border=true)" />
-\</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=PallaviBobde&layout=compact&theme=tokyonight&hide_border=true)
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=PallaviBobde&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity](https://github-readme-activity-graph.vercel.app/graph?username=PallaviBobde\&theme=tokyo-night\&hide_border=true\&area=true\&custom_title=Contribution%20Activity)" width="100%" />
-\</p>
+![GitHub Streak](https://streak-stats.demolab.com?user=PallaviBobde&theme=tokyonight&hide_border=true)
+
+---
+
+## 📈 Contribution Activity
+
+![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=PallaviBobde&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity)
 
 ---
 
@@ -203,10 +191,16 @@ I'm always interested in meeting people who enjoy solving challenging problems, 
 
 Whether it's an interesting engineering challenge, an early-stage product, or an opportunity to build something from scratch — let's connect.
 
-\<p align="center">   \<a href="[https://pallavi-bobde.vercel.app/](https://pallavi-bobde.vercel.app/)">     \<img src="[https://img.shields.io/badge/Explore_My_Work-7C3AED?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Explore_My_Work-7C3AED?style=for-the-badge\&logo=vercel\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/pallavi-bobde/](https://www.linkedin.com/in/pallavi-bobde/)">     \<img src="[https://img.shields.io/badge/Let](https://img.shields.io/badge/Let)'s_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />   \</a>   \<a href="mailto\:pallavibobde1\@gmail.com">     \<img src="[https://img.shields.io/badge/Get_In_Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Get_In_Touch-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
+[![Portfolio](https://img.shields.io/badge/EXPLORE_MY_WORK-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://pallavi-bobde.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LET'S_CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pallavi-bobde/)
+[![Email](https://img.shields.io/badge/GET_IN_TOUCH-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pallavibobde1@gmail.com)
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Think+in+Products.;Engineer+with+Purpose.;Build.+Learn.+Ship.+Repeat](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=17\&duration=3000\&pause=1000\&color=58A6FF\&center=true\&vCenter=true\&width=700\&lines=Think+in+Products.;Engineer+with+Purpose.;Build.+Learn.+Ship.+Repeat)." /> \</p>
+![Closing Animation](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Think+in+Products.;Engineer+with+Purpose.;Build.+Learn.+Ship.+Repeat.)
 
-\<p align="center">   \<i>Building products. Solving problems. Making ideas real. 🚀\</i> \</p>
+*Building products. Solving problems. Making ideas real. 🚀*
 
-\<p align="center">   \<sub>Designed & engineered by Pallavi Bobde\</sub> \</p>
+---
+
+<p align="center">
+  <i>Designed & engineered by Pallavi Bobde</i>
+</p>
