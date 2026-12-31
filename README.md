@@ -1,9 +1,9 @@
 <p align="center">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/space/intro-mobile-light.svg">
-    <source media="(max-width: 600px)" srcset="assets/space/intro-mobile.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/space/intro-light.svg">
-    <img src="assets/space/intro.svg" width="828" alt="Pallavi Bobde, Full-Stack, Mobile and AI Engineer. I build web apps, iOS and Android apps, and AI-powered products, from the first requirement to the live deployment. Illustration: a solar system with one planet for each project: EduZapp, TalenHire, FitOpe, Pragati Academy, Video Meet and Nash G Zorg.">
+    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/space/solar-mobile-light.svg">
+    <source media="(max-width: 600px)" srcset="assets/space/solar-mobile.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/space/solar-light.svg">
+    <img src="assets/space/solar.svg" width="828" alt="Pallavi Bobde, Full-Stack, Mobile and AI Engineer. I build web apps, iOS and Android apps, and AI-powered products, from the first requirement to the live deployment. Illustration: a solar system with one planet for each project: EduZapp, TalenHire, FitOpe, Pragati Academy, Video Meet and Nash G Zorg.">
   </picture>
 </p>
 
