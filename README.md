@@ -1,77 +1,79 @@
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg">
-  <img src="assets/hero.svg" width="100%" alt="Pallavi Bobde, Full-Stack Engineer. Web, mobile and applied AI. Built modules for an app used by 10K+ doctors.">
-</picture>
-
 <p align="center">
-  <b><a href="https://pallavi-bobde.vercel.app/">Portfolio</a></b> &nbsp;·&nbsp;
-  <b><a href="https://www.linkedin.com/in/pallavi-bobde/">LinkedIn</a></b> &nbsp;·&nbsp;
-  <b><a href="mailto:pallavibobde1@gmail.com">pallavibobde1@gmail.com</a></b> &nbsp;·&nbsp;
-  Pune, India
-</p>
-
-## About
-
-**Full-stack engineer with 3+ years of experience building production web and mobile applications.** I work closely with founders and product teams, from the first requirement to the live deployment, across healthcare, EdTech, legal-tech and fitness.
-
-## Things I've built
-
-<p align="center">
-  <a href="https://www.eduzapp.com/"><img src="assets/eduzapp.svg" width="100%" alt="EduZapp: branded learning apps and websites for coaching institutes."></a>
-  <a href="https://talenhire.com"><img src="assets/talenhire.svg" width="100%" alt="TalenHire: AI-powered interview platform."></a>
-  <a href="https://your-fitope.vercel.app/welcome"><img src="assets/fitope.svg" width="49%" alt="FitOpe: fitness and nutrition app."></a>
-  <a href="https://play.google.com/store/apps/details?id=com.pragatiacademy"><img src="assets/pragati.svg" width="49%" alt="Pragati Academy: Android learning app."></a>
-  <a href="https://video-meet-iota.vercel.app"><img src="assets/videomeet.svg" width="100%" alt="Video Meet: browser-based video conferencing."></a>
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/cosmos/intro-mobile-light.svg">
+    <source media="(max-width: 600px)" srcset="assets/cosmos/intro-mobile.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/cosmos/intro-light.svg">
+    <img src="assets/cosmos/intro.svg" width="828" alt="Pallavi Bobde, Full-Stack, Mobile and AI Engineer. I build web apps, iOS and Android apps, and AI-powered products, from the first requirement to the live deployment. Illustration: a solar system with one planet for each project: EduZapp, TalenHire, FitOpe, Pragati Academy, Video Meet and Nash G Zorg.">
+  </picture>
 </p>
 
 <p align="center">
-  Also: <a href="https://github.com/PallaviBobde/your-fitness">FitOpe source code</a> ·
-  <a href="https://youtube-dada.vercel.app">MediaTube</a> ·
-  <a href="https://veberszone.com">VebersZone</a>
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/cosmos/career-mobile-light.svg">
+    <source media="(max-width: 600px)" srcset="assets/cosmos/career-mobile.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/cosmos/career-light.svg">
+    <img src="assets/cosmos/career.svg" width="828" alt="Experience. 4+ years, 20+ client projects, about 30% smaller website bundle. Software Developer at VebersZone since 2024, previously Software Developer and Developer Intern at Bajaj Finserv Health, and Website Developer Intern at Jiva Crafts. B.Tech in IT, UIT Bhopal, 2019 to 2023.">
+  </picture>
 </p>
-
-## Freelance and client work
 
 <p align="center">
-  <a href="https://nashgzorg.com"><img src="assets/nashgzorg.svg" width="100%" alt="Nash G Zorg: website for an elderly and home care provider."></a>
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/cosmos/universe-mobile-light.svg">
+    <source media="(max-width: 600px)" srcset="assets/cosmos/universe-mobile.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/cosmos/universe-light.svg">
+    <img src="assets/cosmos/universe.svg" width="828" alt="Things I've built. EduZapp: branded apps and websites for coaching institutes, with live classes and tests. TalenHire: AI-powered interviews that help teams assess candidates and hire faster. FitOpe: food, training, weight and recovery, with 265 Indian foods and 105 exercises. Pragati Academy: lectures, study material, tests and quizzes in one Android app. Video Meet: video conferencing that runs in the browser. Nash G Zorg: website for an elderly and home care provider in Breda, Netherlands.">
+  </picture>
 </p>
-
-## Tech stack
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,redux,tailwind" alt="React, Next.js, TypeScript, JavaScript, Redux, Tailwind" /><br>
-**Frontend and mobile:** React, React Native, Next.js, TypeScript, Redux, React Query, Tailwind CSS
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,py,postgres,mongodb,appwrite" alt="Node.js, Express, Python, PostgreSQL, MongoDB, Appwrite" /><br>
-**Backend and data:** Node.js, Express, REST APIs, Python, SQL, PostgreSQL, MongoDB, Appwrite
-
-<img src="https://skillicons.dev/icons?i=aws,azure,docker,git,github,jest,figma" alt="AWS, Azure, Docker, Git, GitHub, Jest, Figma" /><br>
-**Cloud and tools:** AWS, Azure, Docker, Git, GitHub, Jest, Figma
-
-## Experience and education
 
 <p align="center">
-  <img src="assets/experience.svg" width="820" alt="Experience: Software Developer at VebersZone since September 2024; Software Developer and Intern at Bajaj Finserv Health, 2022 to 2024; Website Developer Intern at Jiva Crafts, 2021 to 2022. Education: B.Tech in Information Technology, UIT Bhopal, 2019 to 2023.">
+  <a href="https://www.eduzapp.com/">EduZapp</a> &nbsp;·&nbsp;
+  <a href="https://talenhire.com">TalenHire</a> &nbsp;·&nbsp;
+  <a href="https://your-fitope.vercel.app/welcome">FitOpe</a> &nbsp;·&nbsp;
+  <a href="https://play.google.com/store/apps/details?id=com.pragatiacademy">Pragati&nbsp;Academy</a> &nbsp;·&nbsp;
+  <a href="https://github.com/PallaviBobde/video-meet">Video&nbsp;Meet</a> &nbsp;·&nbsp;
+  <a href="https://nashgzorg.com">Nash&nbsp;G&nbsp;Zorg</a>
 </p>
 
-<details>
-<summary><b>Read the full details</b></summary>
-<br>
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/cosmos/techstack-mobile-light.svg">
+    <source media="(max-width: 600px)" srcset="assets/cosmos/techstack-mobile.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/cosmos/techstack-light.svg">
+    <img src="assets/cosmos/techstack.svg" width="828" alt="Tech stack. Frontend and mobile: React, React Native, Next.js, TypeScript, JavaScript, Redux, React Query, Tailwind CSS. Backend and data: Node.js, Express, REST APIs, Python, SQL, PostgreSQL, MongoDB, Appwrite. Cloud and tools: AWS, Azure, Docker, Git, GitHub, Jest, Figma. AI tools: ChatGPT, Claude Code, Cursor, GitHub Copilot, Antigravity, Gemini, OpenAI API, Gemini API, RAG, AI voice.">
+  </picture>
+</p>
 
-**Software Developer, VebersZone** (Sep 2024 to present)
-- Delivered **8 client projects** end to end with React, Next.js, React Native and Node.js, deployed on AWS with Docker.
-- Designed REST APIs on MongoDB and PostgreSQL, and automated client reporting with internal dashboards.
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/cosmos/profile-mobile-light.svg">
+    <source media="(max-width: 600px)" srcset="assets/cosmos/profile-mobile.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/cosmos/profile-light.svg">
+    <img src="assets/cosmos/profile.svg" width="828" alt="I&#x27;m a full-stack and mobile engineer with 4+ years of experience building production web and mobile applications, and I build AI-powered products too. I work closely with founders and product teams, from the first requirement to the live deployment, across healthcare, EdTech, legal-tech and fitness. Based in Pune, India. Software Developer, VebersZone, Sep 2024 to present. Delivered 20+ client projects end to end with React, Next.js, React Native and Node.js, deployed on AWS with Docker. Designed REST APIs on MongoDB and PostgreSQL, and automated client reporting with internal dashboards. Software Developer, Bajaj Finserv Health, Jul 2023 to Aug 2024. Built patient-listing and EMR modules for Bajaj Health for Doctors, used by 10K+ doctors. Cut the Hospitals &amp; Labs website bundle size by about 30% and improved its technical SEO. Shipped appointment scheduling and doctor profiles with TypeScript, Redux, React Query and REST APIs. Improved homepage load speed and overall responsiveness. Software Developer Intern, Bajaj Finserv Health, Aug 2022 to Jul 2023. Developed production features for the DoctorRx React Native app on Android and iOS. Ranked in the top 12 of 80 interns and converted to a full-time role. Website Developer Intern, Jiva Crafts, Jun 2021 to Jul 2022. Built responsive client websites with React and Node.js. B.Tech in Information Technology, UIT Bhopal, 2019 to 2023.">
+  </picture>
+</p>
 
-**Software Developer, Bajaj Finserv Health** (Jul 2023 to Aug 2024)
-- Built patient-listing and EMR modules for [Bajaj Health for Doctors](https://play.google.com/store/apps/details?id=com.drx&hl=en_IN), used by **10K+ doctors**.
-- Shipped appointment scheduling and doctor profiles with TypeScript, Redux, React Query and REST APIs.
-- Cut the [Hospitals & Labs website](https://www.bajajfinservhealth.in/) bundle size by **about 30%** and improved its technical SEO.
-- Improved homepage load speed and overall responsiveness.
+<p align="center">
+  <a href="https://github.com/search?q=is%3Apr+author%3APallaviBobde+-user%3APallaviBobde&type=pullrequests"><picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/cosmos/starmap-mobile-light.svg">
+    <source media="(max-width: 600px)" srcset="assets/cosmos/starmap-mobile.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/cosmos/starmap-light.svg">
+    <img src="assets/cosmos/starmap.svg" width="828" alt="Open source. Each star is one of my 12 pull requests: 3 merged and 9 open. claymation: 3 PRs merged. ImprovedTube: 4 PRs open. freeCodeCamp: 3 PRs open. Pebble Agents: 2 PRs open.">
+  </picture></a>
+</p>
 
-**Software Developer Intern, Bajaj Finserv Health** (Aug 2022 to Jul 2023)
-- Developed production features for the DoctorRx React Native app on Android and iOS.
-- Ranked in the **top 12 of 80 interns** and converted to a full-time role.
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/cosmos/connect-mobile-light.svg">
+    <source media="(max-width: 600px)" srcset="assets/cosmos/connect-mobile.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/cosmos/connect-light.svg">
+    <img src="assets/cosmos/connect.svg" width="828" alt="Let's build something. Have a web app, a mobile app or an AI product in mind? I am open to new projects. Email: pallavibobde1@gmail.com. LinkedIn: in/pallavi-bobde. X (Twitter): @PallaviBobde_. Instagram: @heyitspallavi. Portfolio: pallavi-bobde.vercel.app.">
+  </picture>
+</p>
 
-**Website Developer Intern, Jiva Crafts** (Jun 2021 to Jul 2022)
-- Built responsive client websites with React and Node.js.
-
-</details>
+<p align="center">
+  <a href="mailto:pallavibobde1@gmail.com">Email</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/pallavi-bobde/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://x.com/PallaviBobde_">X&nbsp;(Twitter)</a> &nbsp;·&nbsp;
+  <a href="https://www.instagram.com/heyitspallavi/">Instagram</a> &nbsp;·&nbsp;
+  <a href="https://pallavi-bobde.vercel.app/">Portfolio</a>
+</p>
